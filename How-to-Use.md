@@ -1,4 +1,4 @@
-[This script](https://github.com/dynamiccookies/marquette-county-mi-wikipedia/blob/main/top-employers.js) scrapes the Principal Employers data from the [Lake Superior Community Partnership webpage](https://marquette.org/principal-employers/). It then automatically builds and formats the code with the data for two tables representing the principal private and public employers in the county.
+[This script](https://github.com/dynamiccookies/marquette-county-mi-wikipedia/blob/main/top-employers.js) scrapes the Principal Employers data from the [Lake Superior Community Partnership webpage](https://marquette.org/principal-employers/). It then automatically builds and formats code with the data for two tables representing the principal private and public employers in the county.
 
 
 ### Steps
